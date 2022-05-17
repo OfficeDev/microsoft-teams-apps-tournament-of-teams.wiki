@@ -2,7 +2,7 @@
 
 Tournament of Teams is not enabled by default. Admin needs to enable it from "Enable Tournament of Teams" link when the app is opened for the first time.
 
-![Quick Start Guide](../Images/FirstLoad.png) 
+![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/FirstLoad.png) 
 
 On enabling "Tournament of Teams": 
 
@@ -40,7 +40,7 @@ Below are the master lists in SharePoint that need to be managed by the TOT Admi
 
 - Created Tournaments are not started by default. Admin can start the tournament from "Manage Tournaments" screen.
 
-    ![Quick Start Guide](../Images/CreateTournament.png) 
+    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/CreateTournament.png) 
 
 
 ### Manage Tournaments 
@@ -49,7 +49,7 @@ Below are the master lists in SharePoint that need to be managed by the TOT Admi
 
  - Multiple tournaments can be active at a time. 
 
-    ![Quick Start Guide](../Images/ManageTournament.png) 
+    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/ManageTournament.png) 
 
 
 ### My Dashboard
@@ -64,7 +64,7 @@ Below are the master lists in SharePoint that need to be managed by the TOT Admi
 
 - The users must complete at least one action to be considered as a participant in that tournament. The ranks are calculated only among the participants. 
 
-    ![Quick Start Guide](../Images/MyDashboard.png) 
+    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/MyDashboard.PNG) 
 
 
 ### Leaderboard
@@ -72,20 +72,20 @@ Below are the master lists in SharePoint that need to be managed by the TOT Admi
 - Leader board is available to everyone. It shows the list of all participants in the selected active tournament along with their points and ranks. 
 - By default, the first tournament in the "My Tournaments" will be selected. If the user has not participated in any of the tournaments yet, first tournament in the "Active Tournaments" will be selected.
 
-    ![Quick Start Guide](../Images/TOTLeaderBoard.png) 
+    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/TOTLeaderBoard.PNG) 
 
 
 ### Digital Badge
 
 Digital Badge is intended to allow tournament users to apply a digital badge on their profile image. It provides an easy and seamless process to share the recognition as a champion with the team.
 
-![Quick Start Guide](../Images/Digitalbadge.png) 
+![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/Digitalbadge.png) 
 
 TOT administrators can upload digital badges and tag it with a specific tournament in the "Digital Badge Assets" library in SharePoint site. Users would have to complete a tournament to earn tournament specific badges. Users can select from multiple badges that they earned, preview the profile picture and apply on their profile picture.<br/>
 
-![Quick Start Guide](../Images/MultipleBadges.png) 
+![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/MultipleBadges.png) 
 
-![Quick Start Guide](../Images/ManageBadges.png) 
+![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/ManageBadges.png) 
 
 
 ### Tournaments Report
@@ -94,4 +94,4 @@ TOT administrators can upload digital badges and tag it with a specific tourname
 - Report feature is available only for completed tournaments.
 - A report can be viewed for "All Tournaments" or a particular tournament.
 
-![Quick Start Guide](../Images/TOTReports.png) 
+![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/TOTReports.png) 
