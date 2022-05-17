@@ -13,27 +13,27 @@ Continuing below steps you can take the tot.sppkg file from the ***tot.sppkg*** 
 
 1. Open SharePoint and sign in using the administrator account. Click on the "dots" icon in the top left corner of the banner.
 
-    ![Quick Start Guide](../Images/banner.png) 
+    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/banner.png) 
  
 2.	Select Admin from the menu that appears. 
 
-    ![Quick Start Guide](../Images/Admin_menu.png) 
+    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/Admin_menu.png) 
 
 3.	Select SharePoint from the menu that appears. You may need to click "... Show all" for the SharePoint entry to appear. 
 
-    ![Quick Start Guide](../Images/Admin_menu2.png) 
+    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/Admin_menu2.png) 
 
 4.	You will be directed to the SharePoint admin center.
 
-    ![Quick Start Guide](../Images/Admin_menu3.png) 
+    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/Admin_menu3.png) 
 
 5.	Click on "More features" menu item. Locate the Apps section and click the ***Open*** button.  
 
-    ![Quick Start Guide](../Images/Admin_menu4.png)
+    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/Admin_menu4.png)
  
 6.	Click the ***App Catalog*** link. 
 
-    ![Quick Start Guide](../Images/AppCatalog.png) 
+    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/AppCatalog.png) 
 
   *If you do not see an app catalog available, use the instructions <a href='https://docs.microsoft.com/en-us/sharepoint/use-app-catalog#step-1-create-the-app-catalog-site-collection' target="_blank">here</a> to create a new app catalog before continuing.* 
 
@@ -41,29 +41,29 @@ Continuing below steps you can take the tot.sppkg file from the ***tot.sppkg*** 
 
 7.	Click the ***Distribute apps for SharePoint*** link.
  
-    ![Quick Start Guide](../Images/AppCatalog2.png) 
+    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/AppCatalog2.png) 
 
 8.	Click the ***New*** menu item 
 
-    ![Quick Start Guide](../Images/AppCatalog3.png) 
+    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/AppCatalog3.png) 
 
 9.	Click the ***Choose Files*** button, select the ***tot.sppkg*** file you downloaded or created earlier, and click on ***OK***
 
-    ![Quick Start Guide](../Images/AppCatalog4.png) 
+    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/AppCatalog4.png) 
 
 10.	A confirmation dialog is displayed. Ensure the checkbox for "Make this solution available to all sites in the organization" is chosen and click ***Deploy***.
  
-    ![Quick Start Guide](../Images/Upgrade-2.png) 
+    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/Upgrade-2.png) 
 
 11.	Return to the ***SharePoint admin center***. Under expand the ***Advanced*** menu in the left navigation and select ***API access***. Select and approve all pending requests associated with ***tournamentsofteams***.
 
     **User.ReadWrite** : Allows the app to read the signed-in user's full profile. It also allows the app to update the signed-in user's profile information on their behalf. TOT app uses this permission to read and update the user's profile image with the digital badge.
  
-    ![Quick Start Guide](../Images/APIAccess.png) 
+    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/APIAccess.png) 
 
 12.	Return to app list in the App Catalog and select the ***TOT*** app. Select the Files tab in the ribbon and click the ***Sync to Teams*** button.
 
-    ![Quick Start Guide](../Images/SyncToTeams.png)
+    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/SyncToTeams.png)
 
 ### Modern App Catalog 
 
@@ -71,19 +71,19 @@ Continuing below steps you can take the tot.sppkg file from the ***tot.sppkg*** 
 
 1. Click on "Upload" under "Manage Apps" and upload the package file.
 
-    ![Quick Start Guide](../Images/Modern_AppCatalog1.png)
+    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/Modern_AppCatalog1.PNG)
 
 1. After uploading the package, select "Enable this app and add it to all sites" and click on "Enable App"
 
-    ![Quick Start Guide](../Images/Modern_AppCatalog2.png)
+    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/Modern_AppCatalog2.PNG)
 
 1. Click on "Go to API access page" to approve the permissions.
 
-    ![Quick Start Guide](../Images/Modern_AppCatalog3.png)
+    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/Modern_AppCatalog3.PNG)
 
 1. Once done, click on "Add to Teams" to make this app available in Teams
 
-    ![Quick Start Guide](../Images/Modern_AppCatalog6.png)
+    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/Modern_AppCatalog6.PNG)
 
 ## Customized Installation
 
@@ -113,7 +113,7 @@ If desired the administrator can configure the installation location including t
 
 1.	Update the ***"src/webparts/totHome/provisioning/ProvisioningAssets.json"*** configuration file. Changing the values in the JSON file will customize the SharePoint list location and/or schema when it is created during deployment. If you change list names and columns names, the code must be updated based on your requirements.
 
-    ![Quick Start Guide](../Images/Siteconfig1.png)
+    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/Siteconfig1.png)
 
 ```
 · inclusionPath (SharePoint inclusion path - e.g. sites or teams)
@@ -152,22 +152,22 @@ If desired the administrator can configure the installation location including t
  
     This first run experience needs to be completed by the person who will be an admin of the platform, as it is this experience that creates the initial resources. This user that completes the first run is added as a manager of the platform. Alternately you may need a SharePoint admin to run the first run so the site is created and then have them add you as a manager of the platform once the assets have been created. 
 
-    ![Quick Start Guide](../Images/AddTab_TOT.png) 
+    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/AddTab_TOT.png) 
 
 1. Click 'Add' to create the ***'Tournament of Teams'*** tab to your Teams (Alternately you can also just load the app as a personal app in the left rail here too).
 1. After clicking on 'Add', the app will load and you will see a screen as shown below.
 
-    ![App Load](../Images/FirstLoad.png)
+    ![App Load](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/FirstLoad.png)
 
 1. Click on "Enable Tournament of Teams" to activate the setup. After the set up is complete a success message is shown as below. The below snapshot is from Teams in browser. The same message would look different in Teams client.
 
-    ![App Load](../Images/Setup.png)
+    ![App Load](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/Setup.png)
 
-    ![App Set Up](../Images/Success.png) 
+    ![App Set Up](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/success.png) 
 
 1. On refreshing the app, options related to tournaments will be displayed.
 
-    ![TOT Actions](../Images/AdminScreen1.png)
+    ![TOT Actions](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/AdminScreen1.png)
 
 1. If you still see the spinner message and do not see the success message even after 2 minutes or if you see any error alerts, try clicking on refresh icon on top right. If you see the landing page with all the icons shown in the above picture the app set up is complete.
 
@@ -175,7 +175,7 @@ If desired the administrator can configure the installation location including t
 
 1. The landing page for an Admin will have access to the *Create Tournament, Manage Tournaments, Tournament Reports* and the SharePoint lists (*Actions List, ToT Admins, Digital Badge Assets.
  
-    ![TOT Admin Actions](../Images/AdminScreen2.png)
+    ![TOT Admin Actions](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/AdminScreen2.png)
 
 1. Grant Permissions to users:
 
@@ -189,9 +189,9 @@ If desired the administrator can configure the installation location including t
 
     - Select Grant permissions 
  
-      ![Quick Start Guide](../Images/AddEveryone1.png)
+      ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/AddEveryone1.png)
 
-      ![Quick Start Guide](../Images/AddEveryone2.png)
+      ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/AddEveryone2.png)
 
 - Select Share
 - Enter in 'Everyone except external users'
@@ -199,7 +199,7 @@ If desired the administrator can configure the installation location including t
 - Unselect send email
 - Press share
 
-    ![Quick Start Guide](../Images/sitePerms.png) 
+    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-tournament-of-teams/blob/main/Images/sitePerms.png) 
 
 
 ### Completed Install
