@@ -11,8 +11,8 @@
  Yes, TOT v1.1 supports the translations for below 12 languages, 
 
 - Arabic (SA)
-- Chinese
-- Chinese (TW)
+- Chinese (simplified)
+- Chinese (traditional)
 - English (US)
 - French
 - German
